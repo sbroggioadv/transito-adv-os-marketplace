@@ -1,6 +1,6 @@
 ---
 name: responsabilidade-concessionaria
-description: Responsabiliza a concessionária de rodovia por dano ao usuário — responsabilidade OBJETIVA (CF 37 §6º + CDC 14/22) por buraco, animal na pista, objeto estranho ou sinalização deficiente, com o Tema 1.122 STJ (animal doméstico). Traz o LIMITE honesto: assalto à mão armada é fortuito externo e a concessionária NÃO responde (REsp 1.872.260/SP, Info 752). Use quando o cliente sofreu acidente/dano em rodovia pedagiada por buraco, animal, objeto na pista ou falta de sinalização; quando pergunta "a concessionária tem que pagar meu prejuízo?", "bati num animal na estrada", "caí num buraco na rodovia com pedágio", "fui assaltado no pedágio".
+description: Responsabiliza a concessionária de rodovia por dano ao usuário — responsabilidade OBJETIVA (CF 37 §6º + CDC 14/22) por buraco, animal na pista, objeto estranho ou sinalização deficiente, com o Tema 1.122 STJ (animal doméstico). Traz o LIMITE honesto — assalto à mão armada é fortuito externo e a concessionária NÃO responde (REsp 1.872.260/SP, Info 752). Use quando o cliente sofreu acidente/dano em rodovia pedagiada por buraco, animal, objeto na pista ou falta de sinalização; quando pergunta "a concessionária tem que pagar meu prejuízo?", "bati num animal na estrada", "caí num buraco na rodovia com pedágio", "fui assaltado no pedágio".
 ---
 
 # Responsabilidade da Concessionária de Rodovia

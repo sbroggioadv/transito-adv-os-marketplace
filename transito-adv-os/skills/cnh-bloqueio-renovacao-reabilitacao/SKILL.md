@@ -1,6 +1,6 @@
 ---
 name: cnh-bloqueio-renovacao-reabilitacao
-description: Destrava a CNH bloqueada e organiza renovação/desbloqueio — distingue BLOQUEIO (estado processual do prontuário) de SUSPENSÃO (penalidade). Cobre PPD/permissão no 1º ano (art. 148 §2º), validade por idade (art. 147 §2º: 10/5/3 anos), a RENOVAÇÃO AUTOMÁTICA via RNPC (Lei 15.428/2026, art. 268-A §7º), curso de reciclagem + prova para desbloqueio pós-suspensão, e a Súmula 127 STJ (renovação não pode ser condicionada a multa não notificada). Use quando o cliente falar em "CNH bloqueada", "não consigo renovar", "2ª via travada", "permissão/PPD 1º ano", "reabilitar a carteira", "CNH vencida", ou "desbloquear".
+description: Destrava a CNH bloqueada e organiza renovação/desbloqueio — distingue BLOQUEIO (estado processual do prontuário) de SUSPENSÃO (penalidade). Cobre PPD/permissão no 1º ano (art. 148 §2º), validade por idade (art. 147 §2º — 10/5/3 anos), a RENOVAÇÃO AUTOMÁTICA via RNPC (Lei 15.428/2026, art. 268-A §7º), curso de reciclagem + prova para desbloqueio pós-suspensão, e a Súmula 127 STJ (renovação não pode ser condicionada a multa não notificada). Use quando o cliente falar em "CNH bloqueada", "não consigo renovar", "2ª via travada", "permissão/PPD 1º ano", "reabilitar a carteira", "CNH vencida", ou "desbloquear".
 ---
 
 # CNH-BLOQUEIO-RENOVACAO-REABILITACAO

@@ -1,6 +1,6 @@
 ---
 name: remocao-apreensao-e-leilao
-description: Destrava veículo recolhido ao pátio e ataca leilão indevido — remoção pelo art. 271 CTB (NÃO o art. 262, REVOGADO), taxas de pátio/estada limitadas a 6 meses, liberação condicionada, e leilão pelo art. 328 (Lei 13.160/15, prazo 60 dias, saldo do proprietário). A distinção que decide: "apreensão" como penalidade não existe mais; o que retira o carro é medida administrativa que cessa quando a irregularidade é sanada. Use quando o cliente teve o veículo removido/recolhido ao depósito, está pagando diária de pátio, quer liberar o carro, ou foi notificado (ou não) de leilão; "meu carro foi apreendido", "querem leiloar meu veículo", "estão cobrando pátio abusivo".
+description: Destrava veículo recolhido ao pátio e ataca leilão indevido — remoção pelo art. 271 CTB (NÃO o art. 262, REVOGADO), taxas de pátio/estada limitadas a 6 meses, liberação condicionada, e leilão pelo art. 328 (Lei 13.160/15, prazo 60 dias, saldo do proprietário). A distinção que decide — "apreensão" como penalidade não existe mais; o que retira o carro é medida administrativa que cessa quando a irregularidade é sanada. Use quando o cliente teve o veículo removido/recolhido ao depósito, está pagando diária de pátio, quer liberar o carro, ou foi notificado (ou não) de leilão; "meu carro foi apreendido", "querem leiloar meu veículo", "estão cobrando pátio abusivo".
 ---
 
 # Remoção, "Apreensão" & Leilão do Veículo — art. 271 e 328 CTB
